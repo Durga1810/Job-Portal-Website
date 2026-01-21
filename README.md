@@ -1,1 +1,1 @@
-https://github.com/Durga1810/Job-Portal-Website
+https://durga1810.github.io/Job-Portal-Website
